@@ -2,11 +2,16 @@
   "https://www.eldorado.gg/buy-robux/g/70-0-0?offerSortingCriterion=Cheapest": {
     "seenIds": [
       "LpStore|",
-      "SLCrew|0.00464",
-      "Ripsyy|0.00465",
+      "preroses|0.0043",
+      "RobuxHaven|0.0043",
+      "SLCrew|0.00477",
+      "Ripsyy|0.00478",
+      "350btc|0.0048",
       "Iuca|0.0048",
       "ZenSellerCheap|0.0048",
       "HuNtVault|0.0048",
+      "SLCrew|0.00464",
+      "Ripsyy|0.00465",
       "Dimi999|0.00484",
       "SinguaStore|0.00484",
       "RobuxHQ|0.00485",
@@ -205,12 +210,12 @@
       "JumpyGame-SZW0|0.0051"
     ],
     "initialized": true,
-    "lastChecked": 1797637769848
+    "lastChecked": 1797648258878
   },
   "https://www.eldorado.gg/roblox-items/i/70-2-0?searchQuery=basketball%20legends&offerSortingCriterion=Price&isAscending=false": {
     "seenIds": [],
     "initialized": true,
-    "lastChecked": 1797637770448
+    "lastChecked": 1797648259216
   },
   "https://gameflip.com/shop?term=Basketball%20Legends&limit=36&price=10001%2C250000&status=onsale&page=1&start=0": {
     "seenIds": [
@@ -219,33 +224,37 @@
       "ca591e1f-7d03-4ae8-84b0-0b63ad8b2a07",
       "8582eb94-773f-4e0c-8e40-c2c30462345e",
       "511bcee2-a2ad-4241-872c-da504246a075",
-      "aff674b4-47ca-490e-9edb-3f14d42e6cc6",
-      "48fdb273-3dab-40a9-8568-4e116de20eef",
       "506f08ab-2d88-4ba1-8d34-cd6ae91fe4bc",
       "677ef65b-d023-4c24-9f4d-1510b1a00a28",
+      "aff674b4-47ca-490e-9edb-3f14d42e6cc6",
+      "48fdb273-3dab-40a9-8568-4e116de20eef",
       "377dcb60-6bd6-4e97-9ce4-4330683e21c5",
       "3a0e31f0-95c4-45be-87cf-a53493e8bd3e",
       "9b5aa9ef-7735-4216-b5f2-397f9c2c4285",
-      "747784d9-c9ae-4b77-8091-a9fe1598917c",
       "96b31f2f-fce5-4b15-b7fb-e57e59a26b99",
-      "886d0e9b-e200-4639-913c-f88f19a17ee7",
-      "4a8541a5-5bbf-4690-9809-16a5705ff1ea",
       "2ce1c76c-0156-4e82-a61a-99115c2217df",
+      "4a8541a5-5bbf-4690-9809-16a5705ff1ea",
+      "886d0e9b-e200-4639-913c-f88f19a17ee7",
+      "747784d9-c9ae-4b77-8091-a9fe1598917c",
+      "c51eabde-e581-4e21-a48a-b84a8744e1f1",
       "fa923b87-5851-4fa1-acae-8cfa6962c611",
       "005b7d28-cba8-423c-ab2d-dbc02e36e6d6",
       "8d5751ab-e112-4056-8d5f-d7cc970c58c0",
-      "c51eabde-e581-4e21-a48a-b84a8744e1f1",
       "90c71e93-1350-4e7d-8afc-6f2cd62a40e6",
+      "3a88e9a1-9a6f-4764-b52d-b01ad4de9073",
+      "e61d6c65-605f-4b98-994e-1e55baab5ed9",
       "663bb523-ed8f-466a-baac-0e0aec9ba560",
       "9828a543-6662-4fc2-8dd5-5f1864a71743",
       "a985dbd8-8322-421c-b1e7-297a3f2f7519",
       "cfa0f435-40c3-438c-b2cf-ca84d31a0107",
-      "e61d6c65-605f-4b98-994e-1e55baab5ed9",
-      "3a88e9a1-9a6f-4764-b52d-b01ad4de9073",
       "dfe99bcf-8289-49fa-b947-9c37aa8c7aa4",
       "98b7311d-e17a-43a2-858c-2864f0af8324",
       "77886d6a-22b9-4190-a513-77783e4cc9c9",
       "5fc71475-17d8-4b3f-ad02-01892b7a638d",
+      "0dc9d82e-1a68-4206-b9a8-17ed5e234018",
+      "e47d18f2-2f13-448e-9de6-a3ae90b256dd",
+      "9ce254de-b932-47f4-ac42-eb42c02aad5a",
+      "ba817bf0-739e-40d7-992e-e11d3fc1c927",
       "221f2e53-0cc6-4a06-b87e-9aec6f4251a4",
       "27e3d4e4-3868-4b4a-8b0a-4fbc20224483",
       "29373e57-8a35-4aaa-93f3-06cc4130b1e4",
@@ -500,6 +509,6 @@
       "0494733a-409d-4eac-9fc9-fce75d497baf"
     ],
     "initialized": true,
-    "lastChecked": 1797637770789
+    "lastChecked": 1797648259447
   }
 }
