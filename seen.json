@@ -1,18 +1,24 @@
 {
   "https://www.eldorado.gg/buy-robux/g/70-0-0?offerSortingCriterion=Cheapest": {
     "seenIds": [
+      "LpStore|",
+      "SLCrew|0.00499",
+      "OldGold|0.005",
+      "BuyBux|0.005",
+      "JumpyGame-SZW0|0.00514",
+      "Zygrox|0.0052",
+      "350btc|0.00524",
+      "VirtShop|0.00526",
+      "Vantoro|0.00526",
       "brqezy_|",
       "RYOLAEDECOIN|0.0042",
       "SLCrew|0.00489",
       "OldGold|0.0051",
-      "JumpyGame-SZW0|0.00514",
-      "Vantoro|0.00526",
       "HQStoregg|0.0053",
       "Zygrox|0.0053",
       "LabubuShops|0.00347",
       "SLCrew|0.00496",
       "350btc|0.0055",
-      "LpStore|",
       "SLCrew|0.00484",
       "VirtShop|0.00485",
       "OldGold|0.00515",
@@ -22,8 +28,6 @@
       "SANGKURIANG|0.0034",
       "LoraendlShop|0.00347",
       "nookette|0.0043",
-      "SLCrew|0.00499",
-      "BuyBux|0.005",
       "OldGold|0.00505",
       "CNLTeam|0.00529",
       "8xe|",
@@ -402,12 +406,12 @@
       "JumpyGame-SZW0|0.0051"
     ],
     "initialized": true,
-    "lastChecked": 1798542829002
+    "lastChecked": 1798570264810
   },
   "https://www.eldorado.gg/roblox-items/i/70-2-0?searchQuery=basketball%20legends&offerSortingCriterion=Price&isAscending=false": {
     "seenIds": [],
     "initialized": true,
-    "lastChecked": 1798542829372
+    "lastChecked": 1798570265281
   },
   "https://gameflip.com/shop?term=Basketball%20Legends&limit=36&price=10001%2C250000&status=onsale&page=1&start=0": {
     "seenIds": [
@@ -422,9 +426,9 @@
       "3a0e31f0-95c4-45be-87cf-a53493e8bd3e",
       "3a88e9a1-9a6f-4764-b52d-b01ad4de9073",
       "8c1fe190-25a6-4460-8606-9259175b8ffe",
+      "8e5d3694-287f-4c06-a909-1c9191c48477",
       "4559e605-ed63-4463-9b88-9a0984191c20",
       "21f49890-9294-4787-9379-963b2e449dda",
-      "8e5d3694-287f-4c06-a909-1c9191c48477",
       "98b7311d-e17a-43a2-858c-2864f0af8324",
       "77886d6a-22b9-4190-a513-77783e4cc9c9",
       "be49c844-b886-43f7-bc3b-96eb8c2bc78c",
@@ -725,6 +729,6 @@
       "0494733a-409d-4eac-9fc9-fce75d497baf"
     ],
     "initialized": true,
-    "lastChecked": 1798542832502
+    "lastChecked": 1798570268935
   }
 }
