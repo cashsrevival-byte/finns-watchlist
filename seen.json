@@ -1,15 +1,22 @@
 {
   "https://www.eldorado.gg/buy-robux/g/70-0-0?offerSortingCriterion=Cheapest": {
     "seenIds": [
+      "LpStore|",
+      "PoniStore|0.00075",
+      "SpicyBear-R6l3|0.00347",
+      "JastorGallywix|0.005",
+      "GrandDev|0.005",
+      "FastEasySeller|0.0051",
+      "OldGold|0.00513",
+      "GG-Smile|0.0052",
+      "VirtShop|0.00524",
       "brqezy_|",
       "JastorGallywix|0.0047",
       "BuyBux|0.00475",
       "PoloShop|0.00512",
-      "OldGold|0.00513",
       "CTA_TERREUR|0.00525",
       "Vantoro|0.00526",
       "CNLTeam|0.00529",
-      "LpStore|",
       "HQStoregg|0.0053",
       "Ripsyy|0.00535",
       "Gaming_Live|0.0055",
@@ -442,34 +449,39 @@
       "JumpyGame-SZW0|0.0051"
     ],
     "initialized": true,
-    "lastChecked": 1798883979271
+    "lastChecked": 1798908614868
   },
   "https://www.eldorado.gg/roblox-items/i/70-2-0?searchQuery=basketball%20legends&offerSortingCriterion=Price&isAscending=false": {
     "seenIds": [],
     "initialized": true,
-    "lastChecked": 1798883979512
+    "lastChecked": 1798908615103
   },
   "https://gameflip.com/shop?term=Basketball%20Legends&limit=36&price=10001%2C250000&status=onsale&page=1&start=0": {
     "seenIds": [
+      "c77fe703-2269-4a51-8feb-5c7f3ed4a1b0",
       "ccf73bd2-c6cf-4096-a94e-de5d036c5082",
       "e2884776-554c-434f-8b5b-f02dc7578da7",
       "47396861-077b-4078-8b5a-bd59e929ba8d",
-      "c77fe703-2269-4a51-8feb-5c7f3ed4a1b0",
       "73b1cc6e-7182-463c-94b7-01befa4b581c",
-      "71f12f3b-1cdb-4c92-8a10-ff00ae828827",
+      "76460d61-36af-4534-80dc-395742e95500",
       "aff674b4-47ca-490e-9edb-3f14d42e6cc6",
-      "ff4de8e7-6416-4da1-b9cb-c89cb16fdbde",
+      "d184b54d-1970-46d1-8343-7d8b59b70520",
+      "09572280-9f4a-470e-aaa9-3a39c99c1273",
+      "a851a7f6-427a-41fd-bb0f-205cb9620ee2",
       "8c1fe190-25a6-4460-8606-9259175b8ffe",
-      "8e5d3694-287f-4c06-a909-1c9191c48477",
+      "bd670483-0cfd-4e41-8159-0b2fcb1db3ad",
+      "ff4de8e7-6416-4da1-b9cb-c89cb16fdbde",
       "4559e605-ed63-4463-9b88-9a0984191c20",
       "21f49890-9294-4787-9379-963b2e449dda",
       "77886d6a-22b9-4190-a513-77783e4cc9c9",
+      "8e5d3694-287f-4c06-a909-1c9191c48477",
       "3dfa0eed-85d5-43c7-9614-43338eb8d337",
       "b4cf6cc9-801b-4c91-bf9e-925e3147adda",
       "461b1eaf-8fa2-4607-969e-60b7bcc23b5d",
       "e222039b-e93a-4dfd-9b9c-c90045c07868",
       "712e8f49-f1c5-478a-bc38-0696607b36d7",
       "d3711f1b-300a-4873-ad1c-b043d2397f2a",
+      "71f12f3b-1cdb-4c92-8a10-ff00ae828827",
       "c3392428-c0aa-4fd1-a0d3-0fff9302bb9d",
       "377dcb60-6bd6-4e97-9ce4-4330683e21c5",
       "511bcee2-a2ad-4241-872c-da504246a075",
@@ -776,6 +788,6 @@
       "0494733a-409d-4eac-9fc9-fce75d497baf"
     ],
     "initialized": true,
-    "lastChecked": 1798883979638
+    "lastChecked": 1798908615258
   }
 }
